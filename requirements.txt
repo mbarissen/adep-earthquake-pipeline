@@ -1,0 +1,27 @@
+# Core data processing
+numpy>=1.26
+pandas>=2.2
+scipy>=1.12
+
+# Geospatial
+geopandas>=0.14
+geopy>=2.4
+shapely>=2.0
+cartopy>=0.22
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+opencv-python>=4.9
+
+# Statistics / classical ML
+statsmodels>=0.14
+scikit-learn>=1.4
+xgboost>=2.0        # optional: 31_classic_ml_timeaware_benchmark.py skips it gracefully if absent
+lightgbm>=4.3        # optional: same as above
+
+# Deep learning (30_train_dl_timeaware_magnitude_pipeline.py)
+tensorflow>=2.15
+
+# Progress bars
+tqdm>=4.66
