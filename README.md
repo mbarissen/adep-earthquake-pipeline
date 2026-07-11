@@ -1,12 +1,11 @@
-# ADEP: Earthquake Feature Engineering, Visualization & Magnitude Prediction
+# Earthquake Feature Engineering, Visualization & Magnitude Prediction
 
 Pipeline for processing earthquake catalogs from the Marmara region and the
 North Anatolian Fault Zone (NAFZ), enriching them with seismological,
 crustal, and fault-proximity features, and benchmarking classical ML and
 deep learning models for earthquake magnitude prediction.
 
-Developed as part of the **Active Deformation & Earthquake Processes
-(ADEP)** project.
+Developed as part of the **Active Deformation & Earthquake Processes** project.
 
 ## Pipeline overview
 
